@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_NZDJPY_NZDJPY_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_NZDJPY_NZDJPY_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 10905,
+  "row_count": 12413,
   "first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 53
   },
   "last_candle": {
-    "time": 1796917980,
-    "Time": "2026-12-10T15:53:00.000000000Z",
-    "open": 86.87,
-    "high": 86.881,
-    "low": 86.864,
-    "close": 86.868,
-    "volume": 197
+    "time": 1797009180,
+    "Time": "2026-12-11T17:13:00.000000000Z",
+    "open": 86.873,
+    "high": 86.873,
+    "low": 86.862,
+    "close": 86.862,
+    "volume": 30
   },
   "csv_file": "OANDA_NZDJPY_NZDJPY_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 10905,
+  "csv_row_count": 12413,
   "csv_first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 53
   },
   "csv_last_candle": {
-    "time": 1796917980,
-    "Time": "2026-12-10T15:53:00.000000000Z",
-    "open": 86.87,
-    "high": 86.881,
-    "low": 86.864,
-    "close": 86.868,
-    "volume": 197
+    "time": 1797009180,
+    "Time": "2026-12-11T17:13:00.000000000Z",
+    "open": 86.873,
+    "high": 86.873,
+    "low": 86.862,
+    "close": 86.862,
+    "volume": 30
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-10T15:54:40.000000000Z",
-  "generated_at": "2026-12-10T15:54:40.000000000Z",
+  "verified_at": "2026-12-11T17:14:36.000000000Z",
+  "generated_at": "2026-12-11T17:14:36.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-09T13:08:00Z",
-        "to": "2026-12-10T15:54:00Z",
+        "from": "2026-12-10T15:48:00Z",
+        "to": "2026-12-11T17:14:00Z",
         "code": 200,
         "msg": "OK"
       }
